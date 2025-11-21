@@ -37,7 +37,7 @@ build/
 .idea/
 *.swp
 *.swo
-*~
+.kiro
 
 # OS
 .DS_Store
@@ -50,3 +50,4 @@ backend/wwwroot/uploads/*
 # Logs
 logs/
 *.log
+.kiro/specs/pdf-insurance-analyzer/tasks.md
